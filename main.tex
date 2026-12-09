@@ -1,8 +1,14 @@
-\documentclass[12pt,a4paper]{article}
+\documentclass[12pt]{scrartcl}
 \usepackage[includeheadfoot,margin=2.5cm]{geometry}
 
 \usepackage[utf8]{inputenc}
-\usepackage{listings}
+\usepackage[newfloat,langlinenos]{minted}
+%% ADD HERE YOUR CUSTOM CODE ENVIRONMENT AND SET DEFAULT VALUES %%
+%% See https://mirror.kumi.systems/ctan/macros/latex/contrib/minted/minted.pdf
+%% for
+\newminted{csharp}{linenos,autogobble,fontsize=\footnotesize}
+% \newminted{cpp}{linenos,autogobble,fontsize=\footnotesize}
+%% Use it then with \begin{csharpcode} \end{csharpcode} or \begin{cppcode} \end{cppcode}
 
 \usepackage{csquotes}
 \usepackage{abbrevs}
